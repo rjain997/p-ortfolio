@@ -1,0 +1,8 @@
+Replace this file with your real resume.
+
+Recommended: export your resume as "resume.pdf" and update the
+download link in index.html:
+
+    <a class="btn btn-ghost" href="resume.pdf" download>Download résumé</a>
+
+(Currently it points to this placeholder file, resume-placeholder.txt.)

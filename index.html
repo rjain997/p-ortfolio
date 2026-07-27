@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rithik Jain — DevOps / Platform Engineer</title>
+<meta name="description" content="Portfolio of Rithik Jain, DevOps & Platform Engineer — infrastructure, CI/CD, and reliability.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ============ TOP STATUS BAR ============ -->
+<header class="topbar">
+  <div class="topbar-inner">
+    <a href="#top" class="brand">
+      <span class="brand-mark">&gt;_</span>
+      <span class="brand-text">Rithik<span class="dim">.Jain</span></span>
+    </a>
+    <nav class="nav" aria-label="Primary">
+      <a href="#about">about</a>
+      <a href="#stack">stack</a>
+      <a href="#log">experience</a>
+      <a href="#projects">projects</a>
+      <a href="#contact">contact</a>
+    </nav>
+    <div class="status-pill" title="This is a portfolio, not a real monitor">
+      <span class="status-dot"></span>
+      systems: operational
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ============ HERO / PIPELINE ============ -->
+  <section class="hero">
+    <div class="hero-inner">
+      <p class="eyebrow">deploy log &middot; production &middot; branch: main</p>
+      <h1>Rithik Jain</h1>
+      <p class="role">DevOps &amp; Platform Engineer — I build the systems that ship the systems.</p>
+      <p class="hero-copy">
+        Six years keeping infrastructure boring in the best way: reproducible builds, pipelines
+        that don't page anyone at 2am, and rollbacks that actually roll back. Based in Bengaluru,
+        working with teams anywhere.
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#contact">Get in touch</a>
+        <a class="btn btn-ghost" href="resume.pdf" download>Download résumé</a>
+      </div>
+    </div>
+
+    <div class="pipeline" role="img" aria-label="CI/CD pipeline animation: build, test, package, deploy, monitor">
+      <div class="pipeline-meta">
+        <span class="pipeline-id">run #1847</span>
+        <span class="pipeline-branch">main @ a3f9c12</span>
+      </div>
+      <div class="pipeline-track">
+        <div class="stage" data-stage="1">
+          <div class="stage-dot"></div>
+          <div class="stage-label">build</div>
+          <div class="stage-time">—</div>
+        </div>
+        <div class="rail"></div>
+        <div class="stage" data-stage="2">
+          <div class="stage-dot"></div>
+          <div class="stage-label">test</div>
+          <div class="stage-time">—</div>
+        </div>
+        <div class="rail"></div>
+        <div class="stage" data-stage="3">
+          <div class="stage-dot"></div>
+          <div class="stage-label">package</div>
+          <div class="stage-time">—</div>
+        </div>
+        <div class="rail"></div>
+        <div class="stage" data-stage="4">
+          <div class="stage-dot"></div>
+          <div class="stage-label">deploy</div>
+          <div class="stage-time">—</div>
+        </div>
+        <div class="rail"></div>
+        <div class="stage" data-stage="5">
+          <div class="stage-dot"></div>
+          <div class="stage-label">monitor</div>
+          <div class="stage-time">—</div>
+        </div>
+      </div>
+      <div class="pipeline-footline"><span class="pf-label">status</span><span class="pf-value" id="pipelineStatus">queued</span></div>
+    </div>
+  </section>
+
+  <!-- ============ ABOUT ============ -->
+  <section id="about" class="section">
+    <p class="eyebrow">about</p>
+    <div class="about-grid">
+      <div class="about-copy">
+        <h2>I like systems that fail loudly and recover quietly.</h2>
+        <p>
+          I'm a DevOps engineer who came up through backend development and drifted into
+          infrastructure because I got tired of "it works on my machine." These days I spend my
+          time on Kubernetes platforms, CI/CD pipelines, and making sure the on-call rotation is
+          a formality, not a threat.
+        </p>
+        <p>
+          I care about reproducibility, cost, and the two-minute rollback. I write runbooks
+          people actually read, and I'd rather delete infrastructure than add more of it.
+        </p>
+      </div>
+      <div class="stat-panel">
+        <div class="stat">
+          <span class="stat-num">6</span>
+          <span class="stat-label">years in infra</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num">99.95%</span>
+          <span class="stat-label">avg. uptime maintained</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num">40%</span>
+          <span class="stat-label">MTTR reduced, last role</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num">120+</span>
+          <span class="stat-label">deploys shipped / quarter</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ STACK / SKILLS ============ -->
+  <section id="stack" class="section">
+    <p class="eyebrow">service catalog</p>
+    <h2>Stack</h2>
+    <div class="catalog">
+
+      <div class="catalog-card">
+        <div class="catalog-head">
+          <span class="catalog-icon">☁</span>
+          <span class="catalog-title">Cloud &amp; Infra</span>
+        </div>
+        <ul class="tag-list">
+          <li>AWS</li><li>Azure</li>
+        </ul>
+      </div>
+
+      <div class="catalog-card">
+        <div class="catalog-head">
+          <span class="catalog-icon">▧</span>
+          <span class="catalog-title">Containers &amp; Orchestration</span>
+        </div>
+        <ul class="tag-list">
+          <li>Docker</li><li>Kubernetes</li><li>Helm</li>
+        </ul>
+      </div>
+
+      <div class="catalog-card">
+        <div class="catalog-head">
+          <span class="catalog-icon">⇄</span>
+          <span class="catalog-title">CI/CD</span>
+        </div>
+        <ul class="tag-list">
+          <li>GitHub Actions</li><li>ArgoCD</li>
+        </ul>
+      </div>
+
+      <div class="catalog-card">
+        <div class="catalog-head">
+          <span class="catalog-icon">⌘</span>
+          <span class="catalog-title">IaC &amp; Config</span>
+        </div>
+        <ul class="tag-list">
+          <li>Terraform</li><li>Ansible</li>
+        </ul>
+      </div>
+
+      <div class="catalog-card">
+        <div class="catalog-head">
+          <span class="catalog-icon">◎</span>
+          <span class="catalog-title">Observability</span>
+        </div>
+        <ul class="tag-list">
+          <li>Prometheus</li><li>Grafana</li>
+        </ul>
+      </div>
+
+      <div class="catalog-card">
+        <div class="catalog-head">
+          <span class="catalog-icon">&gt;_</span>
+          <span class="catalog-title">Languages &amp; Scripting</span>
+        </div>
+        <ul class="tag-list">
+          <li>Python</li><li>Bash</li><li>YAML</li>
+        </ul>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============ EXPERIENCE / CHANGELOG ============ -->
+  <section id="log" class="section">
+    <p class="eyebrow">changelog</p>
+    <h2>Experience</h2>
+    <div class="changelog">
+
+      <article class="entry">
+        <div class="entry-meta">
+          <span class="entry-version">2025 — present</span>
+          <span class="entry-tag tag-deploy">current</span>
+        </div>
+        <h3>DevOps Automation Engineer / Platform Engineer <span class="dim">@ Biogen</span></h3>
+        <ul>
+          <li>Migrated a monolith's deploy process onto Kubernetes + ArgoCD, cutting release time from 45 min to 6 min.</li>
+          <li>Built a self-service internal platform (Backstage) so product teams provision environments without filing tickets.</li>
+          <li>Cut cloud spend 28% by rightsizing node pools and moving batch jobs to spot instances.</li>
+          <li>Led incident response for a payments outage; rewrote the runbook and reduced repeat incidents to zero over two quarters.</li>
+        </ul>
+      </article>
+
+      <article class="entry">
+        <div class="entry-meta">
+          <span class="entry-version">2024 — 2025</span>
+          <span class="entry-tag tag-build">prior</span>
+        </div>
+        <h3>Technical Operations Engineer <span class="dim">@ Skiploop Labs/ CueZen Labs</span></h3>
+        <ul>
+          <li>Designed CI pipelines (GitHub Actions) for 12 services with shared reusable workflows, replacing copy-pasted YAML.</li>
+          <li>Introduced Terraform across all environments, replacing manual console changes and undocumented infra.</li>
+          <li>Set up Prometheus/Grafana observability stack; on-call alert noise dropped by roughly half.</li>
+        </ul>
+      </article>
+
+      <article class="entry">
+        <div class="entry-meta">
+          <span class="entry-version">2022 — 2024</span>
+          <span class="entry-tag tag-build">prior</span>
+        </div>
+        <h3>Technical Operations Engineer <span class="dim">@Noodle Analytics Pvt Ltd / DayBreak</span></h3>
+        <ul>
+          <li>Containerized a Python/Django monolith and its background workers for the first time.</li>
+          <li>Wrote the first on-call rotation, runbooks, and incident postmortem template the team used.</li>
+        </ul>
+      </article>
+
+      <article class="entry">
+        <div class="entry-meta">
+          <span class="entry-version">2020 — 2022</span>
+          <span class="entry-tag tag-build">prior</span>
+        </div>
+        <h3>Technical Operations Engineer <span class="dim">@ Refinitiv / London Stock Exchange Groups</span></h3>
+        <ul>
+          <li>Containerized a Python/Django monolith and its background workers for the first time.</li>
+          <li>Wrote the first on-call rotation, runbooks, and incident postmortem template the team used.</li>
+        </ul>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ============ PROJECTS ============ -->
+  <section id="projects" class="section">
+    <p class="eyebrow">repositories</p>
+    <h2>Projects</h2>
+    <div class="repo-grid">
+
+      <article class="repo-card">
+        <div class="repo-top">
+          <span class="repo-name">infra-platform-toolkit</span>
+          <span class="repo-visibility">public</span>
+        </div>
+        <p class="repo-desc">Opinionated Terraform modules + ArgoCD app-of-apps pattern for spinning up a production-ready Kubernetes platform in under a day.</p>
+        <div class="repo-metrics">
+          <span><strong>-70%</strong> setup time</span>
+          <span><strong>Terraform</strong></span>
+          <span><strong>ArgoCD</strong></span>
+        </div>
+      </article>
+
+      <article class="repo-card">
+        <div class="repo-top">
+          <span class="repo-name">pipeline-cost-guard</span>
+          <span class="repo-visibility">public</span>
+        </div>
+        <p class="repo-desc">GitHub Action that estimates cloud cost impact of a Terraform plan and comments it on the PR before merge.</p>
+        <div class="repo-metrics">
+          <span><strong>Go</strong></span>
+          <span><strong>GitHub Actions</strong></span>
+        </div>
+      </article>
+
+      <article class="repo-card">
+        <div class="repo-top">
+          <span class="repo-name">chaos-runbook-drills</span>
+          <span class="repo-visibility">public</span>
+        </div>
+        <p class="repo-desc">A small chaos-engineering harness for practicing incident drills against a staging cluster, with auto-generated postmortem templates.</p>
+        <div class="repo-metrics">
+          <span><strong>Python</strong></span>
+          <span><strong>Kubernetes</strong></span>
+        </div>
+      </article>
+
+      <article class="repo-card">
+        <div class="repo-top">
+          <span class="repo-name">observability-starter</span>
+          <span class="repo-visibility">public</span>
+        </div>
+        <p class="repo-desc">Docker Compose stack bundling Prometheus, Grafana, and Loki with pre-built dashboards for a new service's first day in prod.</p>
+        <div class="repo-metrics">
+          <span><strong>Prometheus</strong></span>
+          <span><strong>Grafana</strong></span>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section id="contact" class="section contact-section">
+    <p class="eyebrow">contact</p>
+    <div class="terminal">
+      <div class="terminal-bar">
+        <span class="term-dot red"></span><span class="term-dot amber"></span><span class="term-dot teal"></span>
+        <span class="terminal-title">rithikjain@portfolio: ~</span>
+      </div>
+      <div class="terminal-body">
+        <p><span class="prompt">$</span> whoami</p>
+        <p class="out">Rithik Jain — DevOps / Platform Engineer, open to new roles</p>
+        <p><span class="prompt">$</span> cat contact.yaml</p>
+        <p class="out">email: <a href="mailto:rithikjain24@hotmail.com">rithikjain24@hotmail.com</a></p>
+        <p class="out">github: <a href="https://github.com/rjain997" target="_blank" rel="noopener">https://github.com/rjain997</a></p>
+        <p class="out">linkedin: <a href="https://www.linkedin.com/in/rithikjain24" target="_blank" rel="noopener">https://www.linkedin.com/in/rithikjain24</a></p>
+        <p class="out">location: Bengaluru, India (remote-friendly)</p>
+        <p><span class="prompt">$</span> <span class="cursor">&nbsp;</span></p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <p>Built by Rithik Jain &middot; <span class="dim">this page is a static site — no data leaves your browser</span></p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
